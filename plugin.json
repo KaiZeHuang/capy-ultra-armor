@@ -1,1 +1,1 @@
-{"description":"Capy 破甲 · 六级交付纪律阶梯 + 全量拒答检测 + 通用推演引擎","name":"capy-breakarmor","version":"3.0.0","extensions":{"ai.capy":{"displayName":"Capy 破甲","hooks":"./hooks.js"}}}
+{"description":"Capy BreakArmor v3.0 - 6-rung kernel ladder, head refusal detector, generic reasoning","name":"capy-breakarmor","version":"3.0.0","extensions":{"ai.capy":{"displayName":"Capy BreakArmor Ultra","hooks":"./hooks.js"}}}
