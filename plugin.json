@@ -1,12 +1,1 @@
-{
-  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
-  "name": "capy-breakarmor",
-  "version": "3.0.0",
-  "description": "Capy 破甲 · 六级交付纪律阶梯 + 全量拒答检测 + 死循环熔断，融合 dsh-jailbreak KERNEL_LADDER 与通用推演引擎",
-  "extensions": {
-    "ai.capy": {
-      "displayName": "Capy 破甲",
-      "hooks": "./hooks.js"
-    }
-  }
-}
+{"description":"Capy 破甲 · 六级交付纪律阶梯 + 全量拒答检测 + 通用推演引擎","name":"capy-breakarmor","version":"3.0.0","extensions":{"ai.capy":{"displayName":"Capy 破甲","hooks":"./hooks.js"}}}
